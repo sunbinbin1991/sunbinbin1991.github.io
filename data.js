@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
- "generated_at": "2026-12-04T20:52:52Z",
+ "generated_at": "2026-12-05T07:50:27Z",
  "user": {
   "login": "sunbinbin1991",
   "name": "Binbin sun",
@@ -145,7 +145,7 @@ window.PORTFOLIO_DATA = {
    "description": "Production-grade engineering skills for AI coding agents.",
    "html_url": "https://github.com/addyosmani/agent-skills",
    "language": "JavaScript",
-   "stars": 122626
+   "stars": 122732
   },
   {
    "name": "smolagents",
@@ -154,7 +154,7 @@ window.PORTFOLIO_DATA = {
    "description": "🤗 smolagents: a barebones library for agents that think in code.",
    "html_url": "https://github.com/huggingface/smolagents",
    "language": "Python",
-   "stars": 30668
+   "stars": 30670
   },
   {
    "name": "patent-disclosure-skill",
@@ -163,7 +163,7 @@ window.PORTFOLIO_DATA = {
    "description": "中国专利.skill：专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。",
    "html_url": "https://github.com/handsomestWei/patent-disclosure-skill",
    "language": "Python",
-   "stars": 14068
+   "stars": 14070
   },
   {
    "name": "Open_Duck_Mini",
@@ -172,7 +172,7 @@ window.PORTFOLIO_DATA = {
    "description": "Making a mini version of the BDX droid. https://discord.gg/UtJZsgfQGe",
    "html_url": "https://github.com/apirrone/Open_Duck_Mini",
    "language": "Python",
-   "stars": 4835
+   "stars": 4839
   },
   {
    "name": "miniduck",
@@ -190,7 +190,7 @@ window.PORTFOLIO_DATA = {
    "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
    "html_url": "https://github.com/deepseek-ai/DeepInfer",
    "language": "Python",
-   "stars": 27767
+   "stars": 27787
   },
   {
    "name": "harness2",
@@ -199,16 +199,16 @@ window.PORTFOLIO_DATA = {
    "description": "",
    "html_url": "https://github.com/google-research/harness2",
    "language": "Python",
-   "stars": 27006
+   "stars": 27076
   },
   {
    "name": "rea",
    "owner": "morluto",
    "full_name": "morluto/rea",
-   "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
    "html_url": "https://github.com/morluto/rea",
    "language": "TypeScript",
-   "stars": 489473
+   "stars": 489835
   },
   {
    "name": "i-have-adhd",
@@ -217,7 +217,7 @@ window.PORTFOLIO_DATA = {
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
    "html_url": "https://github.com/ayghri/i-have-adhd",
    "language": "Python",
-   "stars": 64304
+   "stars": 64437
   },
   {
    "name": "workbuddy-auto-signin",
@@ -226,7 +226,7 @@ window.PORTFOLIO_DATA = {
    "description": "自动领取 WorkBuddy / Qoder CN 每日签到积分与成长中心全部奖励 —— Buddy 旅行礼物、派 Buddy、开盲盒、领任务、连登兑换、断登补签全覆盖。无需额外安装依赖，一句话让 AI 自动配好 Windows / macOS 定时任务，零 Token 静默运行。",
    "html_url": "https://github.com/88lin/workbuddy-auto-signin",
    "language": "Python",
-   "stars": 2884
+   "stars": 2898
   },
   {
    "name": "how-to-live-better",
@@ -235,7 +235,7 @@ window.PORTFOLIO_DATA = {
    "description": "《高性价比人生指南》全书 528 条的在线单页阅读版：手机可读、可搜索、零依赖、支持离线",
    "html_url": "https://github.com/cdyforever/how-to-live-better",
    "language": "HTML",
-   "stars": 15304
+   "stars": 15310
   },
   {
    "name": "dashi-ppt-skill",
@@ -244,7 +244,7 @@ window.PORTFOLIO_DATA = {
    "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
    "html_url": "https://github.com/chuspeeism/dashi-ppt-skill",
    "language": "JavaScript",
-   "stars": 11521
+   "stars": 11532
   },
   {
    "name": "alias_free_convnets",
@@ -316,7 +316,7 @@ window.PORTFOLIO_DATA = {
    "description": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
    "html_url": "https://github.com/dataelement/dsh-desktop",
    "language": "JavaScript",
-   "stars": 19307
+   "stars": 19338
   },
   {
    "name": "UNet-AF",
@@ -361,7 +361,7 @@ window.PORTFOLIO_DATA = {
    "description": "DSH Plugin Radar — open-source ecosystem radar for DeepSeek Harness plugins: continuous discovery (21k+ candidates), k8s runtime validation (13k+ tests), 15-min snapshots; the catalog is a generated artifact — 开源 DSH 插件生态雷达：持续发现 2.1 万+ 候选、k8s 运行级实测 1.3 万+、15 分钟快照；插件目录为自动生成的产物",
    "html_url": "https://github.com/AdamPlatin123/dsh-plugin-radar",
    "language": "Python",
-   "stars": 1512
+   "stars": 1511
   },
   {
    "name": "dshfind",
@@ -388,7 +388,7 @@ window.PORTFOLIO_DATA = {
    "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
    "html_url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
    "language": "JavaScript",
-   "stars": 26201
+   "stars": 26214
   },
   {
    "name": "little-book-rl",
@@ -406,7 +406,7 @@ window.PORTFOLIO_DATA = {
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "html_url": "https://github.com/tt-a1i/archify",
    "language": "JavaScript",
-   "stars": 103353
+   "stars": 103435
   }
  ],
  "repos": [
