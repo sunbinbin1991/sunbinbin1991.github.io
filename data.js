@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
- "generated_at": "2026-12-19T12:13:31Z",
+ "generated_at": "2026-12-19T17:08:56Z",
  "user": {
   "login": "sunbinbin1991",
   "name": "Binbin sun",
@@ -189,7 +189,7 @@ window.PORTFOLIO_DATA = {
    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
    "html_url": "https://github.com/jingyaogong/minimind",
    "language": "Python",
-   "stars": 77476
+   "stars": 77505
   },
   {
    "name": "agent-skills",
@@ -198,7 +198,7 @@ window.PORTFOLIO_DATA = {
    "description": "Production-grade engineering skills for AI coding agents.",
    "html_url": "https://github.com/addyosmani/agent-skills",
    "language": "JavaScript",
-   "stars": 125705
+   "stars": 125744
   },
   {
    "name": "smolagents",
@@ -207,7 +207,7 @@ window.PORTFOLIO_DATA = {
    "description": "🤗 smolagents: a barebones library for agents that think in code.",
    "html_url": "https://github.com/huggingface/smolagents",
    "language": "Python",
-   "stars": 30898
+   "stars": 30902
   },
   {
    "name": "patent-disclosure-skill",
@@ -216,7 +216,7 @@ window.PORTFOLIO_DATA = {
    "description": "中国专利.skill：专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。",
    "html_url": "https://github.com/handsomestWei/patent-disclosure-skill",
    "language": "Python",
-   "stars": 14446
+   "stars": 14449
   },
   {
    "name": "Open_Duck_Mini",
@@ -243,7 +243,7 @@ window.PORTFOLIO_DATA = {
    "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
    "html_url": "https://github.com/deepseek-ai/DeepInfer",
    "language": "Python",
-   "stars": 28153
+   "stars": 28156
   },
   {
    "name": "harness2",
@@ -252,7 +252,7 @@ window.PORTFOLIO_DATA = {
    "description": "",
    "html_url": "https://github.com/google-research/harness2",
    "language": "Python",
-   "stars": 30205
+   "stars": 30338
   },
   {
    "name": "rea",
@@ -261,7 +261,7 @@ window.PORTFOLIO_DATA = {
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
    "html_url": "https://github.com/morluto/rea",
    "language": "TypeScript",
-   "stars": 504408
+   "stars": 504599
   },
   {
    "name": "i-have-adhd",
@@ -270,7 +270,7 @@ window.PORTFOLIO_DATA = {
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
    "html_url": "https://github.com/ayghri/i-have-adhd",
    "language": "Python",
-   "stars": 67089
+   "stars": 67111
   },
   {
    "name": "workbuddy-auto-signin",
@@ -279,7 +279,7 @@ window.PORTFOLIO_DATA = {
    "description": "自动领取 WorkBuddy / Qoder CN 每日签到积分与成长中心全部奖励 —— Buddy 旅行礼物、派 Buddy、开盲盒、领任务、连登兑换、断登补签全覆盖。无需额外安装依赖，一句话让 AI 自动配好 Windows / macOS 定时任务，零 Token 静默运行。",
    "html_url": "https://github.com/88lin/workbuddy-auto-signin",
    "language": "Python",
-   "stars": 3225
+   "stars": 3234
   },
   {
    "name": "how-to-live-better",
@@ -288,7 +288,7 @@ window.PORTFOLIO_DATA = {
    "description": "《高性价比人生指南》全书 528 条的在线单页阅读版：手机可读、可搜索、零依赖、支持离线",
    "html_url": "https://github.com/cdyforever/how-to-live-better",
    "language": "HTML",
-   "stars": 15599
+   "stars": 15604
   },
   {
    "name": "dashi-ppt-skill",
@@ -297,7 +297,7 @@ window.PORTFOLIO_DATA = {
    "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
    "html_url": "https://github.com/chuspeeism/dashi-ppt-skill",
    "language": "JavaScript",
-   "stars": 11952
+   "stars": 11956
   },
   {
    "name": "alias_free_convnets",
@@ -414,7 +414,7 @@ window.PORTFOLIO_DATA = {
    "description": "DSH Plugin Radar — open-source ecosystem radar for DeepSeek Harness plugins: continuous discovery (21k+ candidates), k8s runtime validation (13k+ tests), 15-min snapshots; the catalog is a generated artifact — 开源 DSH 插件生态雷达：持续发现 2.1 万+ 候选、k8s 运行级实测 1.3 万+、15 分钟快照；插件目录为自动生成的产物",
    "html_url": "https://github.com/AdamPlatin123/dsh-plugin-radar",
    "language": "Python",
-   "stars": 1509
+   "stars": 1510
   },
   {
    "name": "dshfind",
@@ -441,7 +441,7 @@ window.PORTFOLIO_DATA = {
    "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
    "html_url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
    "language": "JavaScript",
-   "stars": 26887
+   "stars": 26897
   }
  ],
  "repos": [
